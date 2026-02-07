@@ -1,0 +1,339 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #f5f3ed;
+    font-family: Arial, sans-serif;
+}
+
+.logo{
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;            
+    padding: 20px 50px;
+    /* background-color: #fff; */
+}
+
+.site-name {
+    font-size: 2rem;
+    color: #E19E98;
+        font-family: 'Great Vibes', cursive;
+}
+.products{
+    display: flex;                  
+    gap: 30px;                     
+    list-style: none;
+}
+
+.products li{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+.products li:hover{
+    color: #E19E98;               
+}
+
+.shop-now{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #E19E98;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.shop-now:hover{
+    background-color: #d0928d;
+    transform: scale(1.05);
+}
+.hero {
+    position: relative; /* مهم جدًا عشان نقدر نحط النص فوق الصورة */
+    width: 100%;
+    height: 90vh;       /* تقريبا ارتفاع الشاشة */
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /* الصورة تغطي كامل المساحة بدون تشويه */
+}
+
+.hero-text {
+    position: absolute;      /* النص فوق الصورة */
+    top: 50%;                /* في منتصف الارتفاع */
+    left: 50%;               /* في منتصف العرض */
+    transform: translate(-50%, -50%); /* توسيط النص بالضبط */
+    text-align: center;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.products-section {
+    padding: 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.products-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #333;
+ font-family: 'Satisfy', cursive;
+}
+
+.products-section{
+    padding: 50px;
+    background-color: #fff;
+    text-align: center;
+}
+
+
+/* ترتيب الكروت جنب بعض */
+.product-list{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* لو الشاشة صغرت ينزلوا تحت */
+}
+
+/* شكل الكارت */
+.product-item{
+    background-color: #EDE4C2;
+    width: 150px;  
+    height: 200px;            /* حجم صغير */
+    padding: 12px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* الصورة */
+.product-image{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 8px;
+}
+
+/* النص */
+.product-item h3{
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.product-item p{
+    font-size: 0.75rem;
+    color: #555;
+}
+
+/* Hover effect */
+.product-item:hover{
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.banner{
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.banner img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* النص ناحية الشمال */
+.banner-text{
+    position: absolute;
+    top: 50%;
+    left: 8%;                /* يتحكم في مكانه ناحية الشمال */
+    transform: translateY(-50%);
+    color: #333;
+    max-width: 350px;
+}
+
+.banner-text h1{
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.banner-text p{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* زر */
+.shop-btn{
+     background-color: #E19E98;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.shop-btn:hover{
+   background-color: #d0928d;
+    transform: scale(1.05);
+}
+.banner::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background: linear-gradient(to right, rgba(255,255,255,0.8), transparent);
+}
+.contact{
+    padding: 70px 40px;
+    background: #fff;
+}
+
+.contact-container{
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* معلومات */
+.contact-info{
+    flex: 1;
+}
+
+.contact-info h2{
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.info-item{
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* الفورم */
+.contact-form{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    transition: 0.3s;
+}
+
+/* تأثير احترافي عند الكتابة */
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #ff3366;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255,51,102,0.4);
+}
+
+/* زر */
+.contact-form button{
+    background-color: #E19E98;
+    color:white;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    transform: scale(1.05);
+  background-color: #d0928d;
+}
+.footer{
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: #fff;
+    padding: 50px 20px 20px 20px;
+    font-family: 'Arial', sans-serif;
+}
+
+.footer-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+    justify-content: space-between;
+}
+
+.footer-col{
+    flex: 1;
+    min-width: 180px;
+}
+
+.footer-col h3, .footer-col h4{
+    margin-bottom: 15px;
+}
+
+.footer-col p, .footer-col a{
+    font-size: 0.9rem;
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.footer-col a:hover{
+    color: #333;
+}
+
+.social-icons a{
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 1.2rem;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.social-icons a:hover{
+    color: #333;
+    transform: scale(1.2);
+}
+
+/* Footer bottom */
+.footer-bottom{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 15px;
+}
+
+
+
