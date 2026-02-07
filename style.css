@@ -56,23 +56,23 @@ body{
     transform: scale(1.05);
 }
 .hero {
-    position: relative; /* مهم جدًا عشان نقدر نحط النص فوق الصورة */
+    position: relative; 
     width: 100%;
-    height: 90vh;       /* تقريبا ارتفاع الشاشة */
+    height: 90vh;       
     overflow: hidden;
 }
 
 .hero img {
     width: 100%;
     height: 100%;
-    object-fit: cover;  /* الصورة تغطي كامل المساحة بدون تشويه */
+    object-fit: cover;  
 }
 
 .hero-text {
-    position: absolute;      /* النص فوق الصورة */
-    top: 50%;                /* في منتصف الارتفاع */
-    left: 50%;               /* في منتصف العرض */
-    transform: translate(-50%, -50%); /* توسيط النص بالضبط */
+    position: absolute;     
+    top: 50%;              
+    left: 50%;              
+    transform: translate(-50%, -50%); 
     text-align: center;
     color: white;
 }
@@ -107,19 +107,19 @@ body{
 }
 
 
-/* ترتيب الكروت جنب بعض */
+
 .product-list{
     display: flex;
     justify-content: center;
     gap: 20px;
-    flex-wrap: wrap; /* لو الشاشة صغرت ينزلوا تحت */
+    flex-wrap: wrap; 
 }
 
 /* شكل الكارت */
 .product-item{
     background-color: #EDE4C2;
     width: 150px;  
-    height: 200px;            /* حجم صغير */
+    height: 200px;            
     padding: 12px;
     border-radius: 15px;
     text-align: center;
@@ -127,7 +127,7 @@ body{
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* الصورة */
+
 .product-image{
     width: 100%;
     height: 100px;
@@ -135,8 +135,6 @@ body{
     border-radius: 10px;
     margin-bottom: 8px;
 }
-
-/* النص */
 .product-item h3{
     font-size: 1rem;
     margin-bottom: 5px;
@@ -147,7 +145,7 @@ body{
     color: #555;
 }
 
-/* Hover effect */
+
 .product-item:hover{
     transform: translateY(-5px) scale(1.05);
     box-shadow: 0 8px 18px rgba(0,0,0,0.2);
@@ -166,11 +164,11 @@ body{
     object-fit: cover;
 }
 
-/* النص ناحية الشمال */
+
 .banner-text{
     position: absolute;
     top: 50%;
-    left: 8%;                /* يتحكم في مكانه ناحية الشمال */
+    left: 8%;
     transform: translateY(-50%);
     color: #333;
     max-width: 350px;
@@ -186,7 +184,7 @@ body{
     margin-bottom: 20px;
 }
 
-/* زر */
+
 .shop-btn{
      background-color: #E19E98;
     color: white;
@@ -220,7 +218,7 @@ body{
     flex-wrap: wrap;
 }
 
-/* معلومات */
+
 .contact-info{
     flex: 1;
 }
@@ -235,7 +233,7 @@ body{
     font-weight: bold;
 }
 
-/* الفورم */
+
 .contact-form{
     flex: 1;
     display: flex;
@@ -251,7 +249,6 @@ body{
     transition: 0.3s;
 }
 
-/* تأثير احترافي عند الكتابة */
 .contact-form input:focus,
 .contact-form textarea:focus{
     border-color: #ff3366;
@@ -259,7 +256,7 @@ body{
     box-shadow: 0 0 5px rgba(255,51,102,0.4);
 }
 
-/* زر */
+
 .contact-form button{
     background-color: #E19E98;
     color:white;
